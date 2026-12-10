@@ -19,7 +19,7 @@ done
 
 echo "=== 3. Развертывание CLI-конфигов через Stow ==="
 for pkg in zsh kitty fastfetch nvim btop; do
-  stow -v --restow -t "$HOME" "$pkg"
+  rm -f "$HOME/.zshrc" && stow -v --restow -t "$HOME" "$pkg"
 done
 
 echo "=== 4. Установка конфигов, плазмоидов и тем KDE Plasma ==="
