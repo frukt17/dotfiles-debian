@@ -4,10 +4,10 @@
 
 **Минималистичная, быстрая и воспроизводимая конфигурация рабочего окружения на базе GNU Stow**
 
-![OS](https://shields.io/OS-Debian%2013%20%7C%20Fedora-A81D33?style=for-the-badge&logo=linux&logoColor=white)
-![DE](https://shields.io/DE-KDE%20Plasma%206-1D99F3?style=for-the-badge&logo=kde&logoColor=white)
-![Shell](https://shields.io/Shell-Zsh%20%2B%20Oh%20My%20Zsh-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![Terminal](https://shields.io/Terminal-Kitty-EA76CB?style=for-the-badge)
+![OS](https://shields.io)
+![DE](https://shields.io)
+![Shell](https://shields.io)
+![Terminal](https://shields.io)
 
 </div>
 
