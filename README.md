@@ -38,7 +38,7 @@
 ## Структура репозитория
 
 ```text
-dotfiles/
+dotfiles-debian/
 ├── btop/          # Конфигурация системного монитора Btop
 ├── fastfetch/     # Настройки вывода информации о системе
 ├── git/           # Обезличенный шаблон конфигурации Git (.gitconfig.example)
@@ -57,8 +57,8 @@ dotfiles/
 
 1. **Клонируйте репозиторий и запустите установщик:**
    ```bash
-   git clone https://github.com/frukt17/dotfiles.git ~/Projects/dotfiles
-   cd ~/Projects/dotfiles
+   git clone https://github.com/frukt17/dotfiles-debian.git ~/Projects/dotfiles-debian
+   cd ~/Projects/dotfiles-debian
    ./install.sh
    ```
 
