@@ -1,0 +1,15 @@
+*.pem
+*.key
+*.p12
+*.env
+.env*
+~/Projects/dotfiles && ls -la
+!*example*
+id_rsa*
+id_ed25519*
+known_hosts
+*history
+*.log
+*.cache
+*.bak
+*.swp

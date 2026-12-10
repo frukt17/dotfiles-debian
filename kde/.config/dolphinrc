@@ -1,0 +1,24 @@
+MenuBar=Disabled
+
+[General]
+LockPanels=false
+Version=202
+ViewPropsTimestamp=2026,3,27,22,6,21.236
+
+[IconsMode]
+IconSize=96
+PreviewSize=80
+
+[KFileDialog Settings]
+Places Icons Auto-resize=false
+Places Icons Static Size=22
+
+[MainWindow]
+MenuBar=Disabled
+ToolBarsMovable=Enabled
+
+[PreviewSettings]
+Plugins=exrthumbnail,opendocumentthumbnail,kraorathumbnail,fontthumbnail,gsthumbnail,windowsimagethumbnail,mobithumbnail,directorythumbnail,comicbookthumbnail,webarchivethumbnail,jpegthumbnail,djvuthumbnail,audiothumbnail,cursorthumbnail,appimagethumbnail,windowsexethumbnail,imagethumbnail,ebookthumbnail,ffmpegthumbs,rawthumbnail,svgthumbnail,blenderthumbnail,gdk-pixbuf-thumbnailer
+
+[Search]
+Location=Everywhere
