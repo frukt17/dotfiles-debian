@@ -1,6 +1,6 @@
 <div align="center">
 
-# KDE Plasma & Zsh Dotfiles
+# Debian: KDE Plasma & Zsh Dotfiles
 
 **Минималистичная, быстрая и воспроизводимая конфигурация рабочего окружения на базе GNU Stow**
 
