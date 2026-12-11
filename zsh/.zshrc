@@ -85,11 +85,11 @@ plugins=(
   systemd
   dirhistory
   fzf-marks
-  you-should-use
+  zsh-you-should-use
   git-escape-magic
   k
   zsh-bat
-  auto-notify
+  zsh-auto-notify
   fzf-tab
   zsh-autosuggestions
   history-substring-search
